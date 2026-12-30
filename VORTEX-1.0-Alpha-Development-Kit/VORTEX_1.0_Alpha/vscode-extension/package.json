@@ -1,0 +1,48 @@
+{
+  "name": "vortex-language",
+  "displayName": "VORTEX Language",
+  "description": "Syntax highlighting and run command for VORTEX .nxs files",
+  "version": "1.0.0",
+  "publisher": "VORTEXProgrammingLanguage",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "vortex",
+        "aliases": [
+          "VORTEX"
+        ],
+        "extensions": [
+          ".nxs"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "vortex",
+        "scopeName": "source.vortex",
+        "path": "./syntaxes/vortex.tmLanguage.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "vortex.runFile",
+        "title": "VORTEX: Run Current File"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "vortex.runFile",
+        "key": "ctrl+f5",
+        "when": "editorLangId == vortex"
+      }
+    ]
+  }
+}

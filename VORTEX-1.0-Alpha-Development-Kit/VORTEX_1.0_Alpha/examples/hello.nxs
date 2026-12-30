@@ -1,0 +1,3 @@
+say "Hello from VORTEX 1.0 Alpha!"
+let score = 42
+say score

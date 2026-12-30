@@ -1,0 +1,3 @@
+say "This program can be compiled to native code."
+let answer = 6
+say answer

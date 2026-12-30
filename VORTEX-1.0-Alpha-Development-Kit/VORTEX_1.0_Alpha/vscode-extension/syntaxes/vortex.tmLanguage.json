@@ -1,0 +1,29 @@
+{
+  "scopeName": "source.vortex",
+  "patterns": [
+    {
+      "match": "\\b(say|print|let|ask|if|else|while|for|in|range|func|call|class|import|return)\\b",
+      "name": "keyword.control.vortex"
+    },
+    {
+      "match": "\\b(true|false)\\b",
+      "name": "constant.language.vortex"
+    },
+    {
+      "match": "\\b\\d+(\\.\\d+)?\\b",
+      "name": "constant.numeric.vortex"
+    },
+    {
+      "match": "\"([^\"\\\\]|\\\\.)*\"",
+      "name": "string.quoted.double.vortex"
+    },
+    {
+      "match": "'([^'\\\\]|\\\\.)*'",
+      "name": "string.quoted.single.vortex"
+    },
+    {
+      "match": "#.*$",
+      "name": "comment.line.number-sign.vortex"
+    }
+  ]
+}
